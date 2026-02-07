@@ -52,19 +52,23 @@ param(
   # Codex reasoning effort levels (Codex config key: model_reasoning_effort)
   [string[]]$CodexEfforts = @("medium"),
 
-  # Copilot CLI models (from your Copilot CLI picker)
+  # Copilot CLI models (exact names from copilot --help)
   [string[]]$CopilotModels = @(
-    "Claude Sonnet 4.5",
-    "Claude Opus 4.5 (Preview)",
-    "Claude Haiku 4.5",
-    "Claude Sonnet 4",
-    "GPT-5.1",
-    "GPT-5.1-Codex-Mini",
-    "GPT-5.1-Codex",
-    "GPT-5",
-    "GPT-5-Mini",
-    "GPT-4.1",
-    "Gemini 3 Pro (Preview)"
+    "claude-sonnet-4.5",
+    "claude-opus-4.6",
+    "claude-opus-4.5",
+    "claude-haiku-4.5",
+    "claude-sonnet-4",
+    "gemini-3-pro-preview",
+    "gpt-5.2-codex",
+    "gpt-5.2",
+    "gpt-5.1-codex-max",
+    "gpt-5.1-codex",
+    "gpt-5.1",
+    "gpt-5",
+    "gpt-5.1-codex-mini",
+    "gpt-5-mini",
+    "gpt-4.1"
   ),
 
   [switch]$SkipCodex,
