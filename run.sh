@@ -1,1 +1,1 @@
-pwsh ./run-model-review.ps1 -RepoPath ~/code/MudBlazor -OutDir ./Runs2026_02_07 -PerRunTimeoutSec 1800
+pwsh ./run-model-review.ps1 -RepoPath ~/code/MudBlazor -OutDir ./Runs_MudBlazor_2026_02_07 -PerRunTimeoutSec 1800
